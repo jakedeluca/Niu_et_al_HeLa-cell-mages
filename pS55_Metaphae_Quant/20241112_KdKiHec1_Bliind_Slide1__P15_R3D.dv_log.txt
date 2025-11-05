@@ -1,0 +1,2744 @@
+Opened Log for /home/worx/nas4/Keith/Funabiki_Collaboration/5G_Hec1_FIXED/Phospho_Abs/pS55/Exp3_Blind/20241112_KdKiHec1_Bliind_Slide1__P15_R3D.dv at 11/12/2024 09:12:55 AM
+ 
+Created 11/12/2024 09:12:55 AM
+
+Optics:
+	Objective:	Olympus 60X/1.42, Plan Apo N, UIS2, 1-U2B933
+	Lens ID:	10612
+	Illumination:	Critical
+	Aux Magn:	N/A
+
+Image Properties:
+	XY Dimensions:	256 x 256
+	ZWTP Dimensions (expected):	50 x 4 x 1 x 1
+	Pixel Size:	0.1076 0.1076 0.2000
+	Binning:	1
+	Flat Field Calibration:	Off
+
+Camera:
+	Type:	EDGE
+	Gain:	1.000000 X
+	Speed:	95333 kHz
+	Temp Setting:	5.00 C
+
+Slide/Plate Overlay: None
+
+Channels:
+	Orange	EX: Orange	EM: Orange	%T: 50%	Exposure: 0.050	Frequency: 1
+	Green	EX: Green	EM: Green	%T: 70%	Exposure: 0.100	Frequency: 1
+	Far-Red	EX: Far-Red	EM: Far-Red	%T: 80%	Exposure: 0.100	Frequency: 1
+	Blue	EX: Blue	EM: Blue	%T: 10%	Exposure: 0.050	Frequency: 1
+
+Z Sectioning:
+	Focus point at start of scan: Middle
+	OAI Scanning:	 Off	Sample Thickness:	 10.0000 microns
+	Section Spacing:	 0.2000
+	Number of Sections:	 50
+
+------------------------------------------------------------------------
+Full Acquisition Protocol
+------------------------------------------------------------------------
+<?xml version="1.0"?>
+<DeltaVisionAcquisitionProtocol name="Default Protocol">
+    <Microscopy type="Fluorescence" illumination="Critical"/>
+    <Objective objective_name="60X" id="10612" magnification="60.00" refractive_index="1.5150" numerical_aperture="1.4200" pixel_height="0.1076" pixel_width="0.1076" focal_length="3000.0000"/>
+    <Camera name="EDGE">
+        <Description value="EDGE sCMOS_4.2"/>
+        <Size width="256" height="256"/>
+        <Binning value="1 X 1"/>
+        <Bias value="0"/>
+        <Gain value="1.0000"/>
+        <Speed value="95333.0000"/>
+    </Camera>
+    <Plate version="1.0" name="None" rows="1" columns="1">
+        <WellParameters size="0.0010" shape="Round" unit="mm"/>
+        <PlateHeight value="0.0010" unit="mm"/>
+        <BottomThickness value="1.0000" unit="um"/>
+        <BottomInterface name="?"/>
+        <BottomHeight value="0.0010" unit="mm" variability_um="0.00"/>
+        <WellVolume value="0.0000"/>
+        <TopLeftWellCenterOffset horizontal="0.001000" vertical="0.001000" unit="mm"/>
+        <WellSpacing horizontal="0.001000" vertical="0.001000" unit="mm"/>
+    </Plate>
+    <Wavelengths reference_channel_position="1" use_z_offsets="false" use_flat_field_correction="false">
+        <Channel name="Orange" index="0" time_frequency="1" frames_to_average="1" use_for_AF="true" is_reference="false" shuttermask="17" z_step="0.2000">
+            <ExcitationFilter name="Orange" wavelength="542" unit="nm"/>
+            <NeutralDensityFilter name="50%" wavelength="0.3010" unit="Optical Density"/>
+            <EmissionFilter name="Orange" wavelength="597" unit="nm"/>
+            <Exposure time="0.0500" unit="sec"/>
+            <FocusOffset value="0.0000" unit="um"/>
+        </Channel>
+        <Channel name="Green" index="1" time_frequency="1" frames_to_average="1" use_for_AF="false" is_reference="false" shuttermask="17" z_step="0.2000">
+            <ExcitationFilter name="Green" wavelength="475" unit="nm"/>
+            <NeutralDensityFilter name="70%" wavelength="0.1550" unit="Optical Density"/>
+            <EmissionFilter name="Green" wavelength="525" unit="nm"/>
+            <Exposure time="0.1000" unit="sec"/>
+            <FocusOffset value="0.0000" unit="um"/>
+        </Channel>
+        <Channel name="Far-Red" index="2" time_frequency="1" frames_to_average="1" use_for_AF="false" is_reference="false" shuttermask="17" z_step="0.2000">
+            <ExcitationFilter name="Far-Red" wavelength="632" unit="nm"/>
+            <NeutralDensityFilter name="80%" wavelength="0.0970" unit="Optical Density"/>
+            <EmissionFilter name="Far-Red" wavelength="679" unit="nm"/>
+            <Exposure time="0.1000" unit="sec"/>
+            <FocusOffset value="0.0000" unit="um"/>
+        </Channel>
+        <Channel name="Blue" index="3" time_frequency="1" frames_to_average="1" use_for_AF="false" is_reference="false" shuttermask="17" z_step="0.2000">
+            <ExcitationFilter name="Blue" wavelength="390" unit="nm"/>
+            <NeutralDensityFilter name="10%" wavelength="1.0000" unit="Optical Density"/>
+            <EmissionFilter name="Blue" wavelength="435" unit="nm"/>
+            <Exposure time="0.0500" unit="sec"/>
+            <FocusOffset value="0.0000" unit="um"/>
+        </Channel>
+    </Wavelengths>
+    <ZDimensionParameters enabled="true" use_OAI_scan="false" number_of_slices="50" focus_point_at_scan_start="Middle" step="0.2000" image_sequence="4" shutter_behavior="1" use_fast_acquire="true"/>
+    <TimeCourse enabled="false"/>
+    <PlateScan enabled="false"/>
+    <PanelScan enabled="false"/>
+    <PointVisiting enabled="true">
+        <PointToVisit enabled="true" point_number="1" description="" x="71088.8000" y="42829.7700" z="3080.3100"/>
+        <PointToVisit enabled="true" point_number="2" description="" x="71049.9300" y="41162.4800" z="3080.3100"/>
+        <PointToVisit enabled="true" point_number="3" description="" x="71019.8600" y="40804.4400" z="3079.0100"/>
+        <PointToVisit enabled="true" point_number="4" description="" x="70950.6800" y="38639.0900" z="3067.7600"/>
+        <PointToVisit enabled="true" point_number="5" description="" x="70637.8300" y="39063.8400" z="3068.6500"/>
+        <PointToVisit enabled="true" point_number="6" description="" x="70527.0900" y="41641.9900" z="3074.0300"/>
+        <PointToVisit enabled="true" point_number="7" description="" x="70604.5874" y="42618.0933" z="3074.0283"/>
+        <PointToVisit enabled="true" point_number="8" description="" x="70590.4100" y="42928.4700" z="3080.0300"/>
+        <PointToVisit enabled="true" point_number="9" description="" x="70468.9700" y="43629.6100" z="3078.0300"/>
+        <PointToVisit enabled="true" point_number="10" description="" x="70373.8700" y="43909.1800" z="3078.0300"/>
+        <PointToVisit enabled="true" point_number="11" description="" x="70290.2700" y="44154.2900" z="3078.0300"/>
+        <PointToVisit enabled="true" point_number="12" description="" x="70457.7246" y="44852.5317" z="3078.0273"/>
+        <PointToVisit enabled="true" point_number="13" description="" x="70146.1000" y="43825.1200" z="3078.0300"/>
+        <PointToVisit enabled="true" point_number="14" description="" x="69973.2600" y="43738.8900" z="3080.0300"/>
+        <PointToVisit enabled="true" point_number="15" description="" x="69861.5500" y="41531.0100" z="3078.0800"/>
+        <PointToVisit enabled="true" point_number="16" description="" x="69936.6700" y="41291.6700" z="3073.5500"/>
+        <PointToVisit enabled="true" point_number="17" description="" x="69617.1500" y="38529.4800" z="3062.1800"/>
+        <PointToVisit enabled="true" point_number="18" description="" x="69727.3975" y="38662.4072" z="3065.1538"/>
+        <PointToVisit enabled="true" point_number="19" description="" x="69669.4604" y="42199.3359" z="3073.1519"/>
+        <PointToVisit enabled="true" point_number="20" description="" x="69661.3900" y="43404.2200" z="3077.1500"/>
+        <PointToVisit enabled="true" point_number="21" description="" x="69621.3000" y="43641.2600" z="3078.6200"/>
+        <PointToVisit enabled="true" point_number="22" description="" x="69562.6294" y="43792.3364" z="3077.1631"/>
+        <PointToVisit enabled="true" point_number="23" description="" x="69578.7000" y="44044.9500" z="3074.3600"/>
+        <PointToVisit enabled="true" point_number="24" description="" x="69548.7000" y="45360.9400" z="3077.8500"/>
+        <PointToVisit enabled="true" point_number="25" description="" x="69197.8400" y="46419.9900" z="3073.8500"/>
+        <PointToVisit enabled="true" point_number="26" description="" x="69283.8000" y="43415.1700" z="3077.8500"/>
+        <PointToVisit enabled="true" point_number="27" description="" x="69204.2700" y="43193.3800" z="3077.8500"/>
+        <PointToVisit enabled="true" point_number="28" description="" x="69170.5200" y="42201.4800" z="3077.8500"/>
+        <PointToVisit enabled="true" point_number="29" description="" x="69256.7500" y="39070.2400" z="3069.8600"/>
+        <PointToVisit enabled="true" point_number="30" description="" x="69225.9600" y="38324.5300" z="3063.8600"/>
+        <PointToVisit enabled="true" point_number="31" description="" x="69013.8100" y="40375.5400" z="3070.0500"/>
+        <PointToVisit enabled="true" point_number="32" description="" x="68962.6600" y="42293.3900" z="3077.9400"/>
+        <PointToVisit enabled="true" point_number="33" description="" x="68892.5000" y="42560.4400" z="3077.9400"/>
+        <PointToVisit enabled="true" point_number="34" description="" x="68943.9200" y="45495.1000" z="3075.1600"/>
+        <PointToVisit enabled="true" point_number="35" description="" x="68908.5700" y="46036.4500" z="3075.1600"/>
+        <PointToVisit enabled="true" point_number="36" description="" x="68880.9800" y="46405.2900" z="3072.4300"/>
+    </PointVisiting>
+    <SoftwareAutoFocus enabled="false"/>
+    <LaserAutoFocus enabled="false"/>
+    <PostProcessing enabled="false"/>
+</DeltaVisionAcquisitionProtocol>
+
+------------------------------------------------------------------------
+Image Acquisition Log
+------------------------------------------------------------------------
+
+[09:13:23 AM] Note: GFP= Either WT or 5G Cy3=pS55 647=Mad2 
+Image 1
+     Time Point: 381.679965
+     Intensity: Min = 2837 Max = 41009 Mean = 11392.252930
+     Photosensor reading: 1124044.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Orange
+         EX filter: 542 Orange
+         EM filter: 597 Orange
+         ND value:  50%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3082.980000)
+ 
+Image 2
+     Time Point: 381.771485
+     Intensity: Min = 2755 Max = 40919 Mean = 11076.302734
+     Photosensor reading: 1125605.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Orange
+         EX filter: 542 Orange
+         EM filter: 597 Orange
+         ND value:  50%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3082.780000)
+ 
+Image 3
+     Time Point: 381.866434
+     Intensity: Min = 2617 Max = 40395 Mean = 10826.090820
+     Photosensor reading: 1126128.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Orange
+         EX filter: 542 Orange
+         EM filter: 597 Orange
+         ND value:  50%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3082.580000)
+ 
+Image 4
+     Time Point: 381.968955
+     Intensity: Min = 2573 Max = 38260 Mean = 10606.082031
+     Photosensor reading: 1126656.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Orange
+         EX filter: 542 Orange
+         EM filter: 597 Orange
+         ND value:  50%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3082.380000)
+ 
+Image 5
+     Time Point: 382.059436
+     Intensity: Min = 2513 Max = 37034 Mean = 10408.568359
+     Photosensor reading: 1127144.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Orange
+         EX filter: 542 Orange
+         EM filter: 597 Orange
+         ND value:  50%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3082.180000)
+ 
+Image 6
+     Time Point: 382.148481
+     Intensity: Min = 2471 Max = 36867 Mean = 10220.627930
+     Photosensor reading: 1127683.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Orange
+         EX filter: 542 Orange
+         EM filter: 597 Orange
+         ND value:  50%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3081.980000)
+ 
+Image 7
+     Time Point: 382.243249
+     Intensity: Min = 2425 Max = 36761 Mean = 10065.292969
+     Photosensor reading: 1128096.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Orange
+         EX filter: 542 Orange
+         EM filter: 597 Orange
+         ND value:  50%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3081.780000)
+ 
+Image 8
+     Time Point: 382.343482
+     Intensity: Min = 2258 Max = 38471 Mean = 9925.255859
+     Photosensor reading: 1128684.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Orange
+         EX filter: 542 Orange
+         EM filter: 597 Orange
+         ND value:  50%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3081.580000)
+ 
+Image 9
+     Time Point: 382.442180
+     Intensity: Min = 2208 Max = 38439 Mean = 9780.152344
+     Photosensor reading: 1129104.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Orange
+         EX filter: 542 Orange
+         EM filter: 597 Orange
+         ND value:  50%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3081.380000)
+ 
+Image 10
+     Time Point: 382.534268
+     Intensity: Min = 2182 Max = 39894 Mean = 9649.149414
+     Photosensor reading: 1129437.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Orange
+         EX filter: 542 Orange
+         EM filter: 597 Orange
+         ND value:  50%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3081.180000)
+ 
+Image 11
+     Time Point: 382.629519
+     Intensity: Min = 2152 Max = 43319 Mean = 9531.996094
+     Photosensor reading: 1129794.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Orange
+         EX filter: 542 Orange
+         EM filter: 597 Orange
+         ND value:  50%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3080.980000)
+ 
+Image 12
+     Time Point: 382.720531
+     Intensity: Min = 2133 Max = 45490 Mean = 9417.503906
+     Photosensor reading: 1130081.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Orange
+         EX filter: 542 Orange
+         EM filter: 597 Orange
+         ND value:  50%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3080.780000)
+ 
+Image 13
+     Time Point: 382.816037
+     Intensity: Min = 2062 Max = 50814 Mean = 9316.786133
+     Photosensor reading: 1130492.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Orange
+         EX filter: 542 Orange
+         EM filter: 597 Orange
+         ND value:  50%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3080.580000)
+ 
+Image 14
+     Time Point: 382.906991
+     Intensity: Min = 2016 Max = 55467 Mean = 9216.476562
+     Photosensor reading: 1130745.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Orange
+         EX filter: 542 Orange
+         EM filter: 597 Orange
+         ND value:  50%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3080.380000)
+ 
+Image 15
+     Time Point: 383.009493
+     Intensity: Min = 1991 Max = 64792 Mean = 9121.105469
+     Photosensor reading: 1131066.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Orange
+         EX filter: 542 Orange
+         EM filter: 597 Orange
+         ND value:  50%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3080.180000)
+ 
+Image 16
+     Time Point: 383.102766
+     Intensity: Min = 1930 Max = 65535 Mean = 9024.309570
+     Photosensor reading: 1131269.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Orange
+         EX filter: 542 Orange
+         EM filter: 597 Orange
+         ND value:  50%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3079.980000)
+ 
+Image 17
+     Time Point: 383.194463
+     Intensity: Min = 1859 Max = 65535 Mean = 8932.462891
+     Photosensor reading: 1131305.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Orange
+         EX filter: 542 Orange
+         EM filter: 597 Orange
+         ND value:  50%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3079.780000)
+ 
+Image 18
+     Time Point: 383.289475
+     Intensity: Min = 1854 Max = 65535 Mean = 8846.375000
+     Photosensor reading: 1131575.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Orange
+         EX filter: 542 Orange
+         EM filter: 597 Orange
+         ND value:  50%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3079.580000)
+ 
+Image 19
+     Time Point: 383.384771
+     Intensity: Min = 1809 Max = 65535 Mean = 8763.203125
+     Photosensor reading: 1131876.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Orange
+         EX filter: 542 Orange
+         EM filter: 597 Orange
+         ND value:  50%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3079.380000)
+ 
+Image 20
+     Time Point: 383.474466
+     Intensity: Min = 1814 Max = 65535 Mean = 8688.050781
+     Photosensor reading: 1131847.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Orange
+         EX filter: 542 Orange
+         EM filter: 597 Orange
+         ND value:  50%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3079.180000)
+ 
+Image 21
+     Time Point: 383.585537
+     Intensity: Min = 1782 Max = 65535 Mean = 8614.502930
+     Photosensor reading: 1132195.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Orange
+         EX filter: 542 Orange
+         EM filter: 597 Orange
+         ND value:  50%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3078.980000)
+ 
+Image 22
+     Time Point: 383.677515
+     Intensity: Min = 1744 Max = 65535 Mean = 8537.814453
+     Photosensor reading: 1132280.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Orange
+         EX filter: 542 Orange
+         EM filter: 597 Orange
+         ND value:  50%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3078.780000)
+ 
+Image 23
+     Time Point: 383.773233
+     Intensity: Min = 1760 Max = 58252 Mean = 8464.842773
+     Photosensor reading: 1132313.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Orange
+         EX filter: 542 Orange
+         EM filter: 597 Orange
+         ND value:  50%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3078.580000)
+ 
+Image 24
+     Time Point: 383.860493
+     Intensity: Min = 1741 Max = 52949 Mean = 8391.582031
+     Photosensor reading: 1132419.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Orange
+         EX filter: 542 Orange
+         EM filter: 597 Orange
+         ND value:  50%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3078.380000)
+ 
+Image 25
+     Time Point: 383.973968
+     Intensity: Min = 1697 Max = 48383 Mean = 8318.249023
+     Photosensor reading: 1132656.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Orange
+         EX filter: 542 Orange
+         EM filter: 597 Orange
+         ND value:  50%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3078.180000)
+ 
+Image 26
+     Time Point: 384.065508
+     Intensity: Min = 1684 Max = 46827 Mean = 8247.004883
+     Photosensor reading: 1132649.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Orange
+         EX filter: 542 Orange
+         EM filter: 597 Orange
+         ND value:  50%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3077.980000)
+ 
+Image 27
+     Time Point: 384.162452
+     Intensity: Min = 1685 Max = 43527 Mean = 8176.526855
+     Photosensor reading: 1132844.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Orange
+         EX filter: 542 Orange
+         EM filter: 597 Orange
+         ND value:  50%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3077.780000)
+ 
+Image 28
+     Time Point: 384.256520
+     Intensity: Min = 1638 Max = 47712 Mean = 8103.954102
+     Photosensor reading: 1132736.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Orange
+         EX filter: 542 Orange
+         EM filter: 597 Orange
+         ND value:  50%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3077.580000)
+ 
+Image 29
+     Time Point: 384.341309
+     Intensity: Min = 1585 Max = 44148 Mean = 8037.522461
+     Photosensor reading: 1132761.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Orange
+         EX filter: 542 Orange
+         EM filter: 597 Orange
+         ND value:  50%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3077.380000)
+ 
+Image 30
+     Time Point: 384.466790
+     Intensity: Min = 1612 Max = 41684 Mean = 7969.600098
+     Photosensor reading: 1132994.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Orange
+         EX filter: 542 Orange
+         EM filter: 597 Orange
+         ND value:  50%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3077.180000)
+ 
+Image 31
+     Time Point: 384.560496
+     Intensity: Min = 1605 Max = 43233 Mean = 7902.916016
+     Photosensor reading: 1133014.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Orange
+         EX filter: 542 Orange
+         EM filter: 597 Orange
+         ND value:  50%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3076.980000)
+ 
+Image 32
+     Time Point: 384.651474
+     Intensity: Min = 1559 Max = 48143 Mean = 7839.924805
+     Photosensor reading: 1132940.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Orange
+         EX filter: 542 Orange
+         EM filter: 597 Orange
+         ND value:  50%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3076.780000)
+ 
+Image 33
+     Time Point: 384.743969
+     Intensity: Min = 1622 Max = 55642 Mean = 7769.251953
+     Photosensor reading: 1132951.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Orange
+         EX filter: 542 Orange
+         EM filter: 597 Orange
+         ND value:  50%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3076.580000)
+ 
+Image 34
+     Time Point: 384.871994
+     Intensity: Min = 1519 Max = 61367 Mean = 7703.130371
+     Photosensor reading: 1133172.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Orange
+         EX filter: 542 Orange
+         EM filter: 597 Orange
+         ND value:  50%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3076.380000)
+ 
+Image 35
+     Time Point: 384.965307
+     Intensity: Min = 1561 Max = 63535 Mean = 7642.959961
+     Photosensor reading: 1133190.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Orange
+         EX filter: 542 Orange
+         EM filter: 597 Orange
+         ND value:  50%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3076.180000)
+ 
+Image 36
+     Time Point: 385.056314
+     Intensity: Min = 1565 Max = 63203 Mean = 7581.766113
+     Photosensor reading: 1133105.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Orange
+         EX filter: 542 Orange
+         EM filter: 597 Orange
+         ND value:  50%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3075.980000)
+ 
+Image 37
+     Time Point: 385.176313
+     Intensity: Min = 1582 Max = 57730 Mean = 7514.204590
+     Photosensor reading: 1133200.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Orange
+         EX filter: 542 Orange
+         EM filter: 597 Orange
+         ND value:  50%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3075.780000)
+ 
+Image 38
+     Time Point: 385.265783
+     Intensity: Min = 1563 Max = 54921 Mean = 7455.479004
+     Photosensor reading: 1133176.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Orange
+         EX filter: 542 Orange
+         EM filter: 597 Orange
+         ND value:  50%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3075.580000)
+ 
+Image 39
+     Time Point: 385.358774
+     Intensity: Min = 1595 Max = 47568 Mean = 7391.444824
+     Photosensor reading: 1133008.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Orange
+         EX filter: 542 Orange
+         EM filter: 597 Orange
+         ND value:  50%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3075.380000)
+ 
+Image 40
+     Time Point: 385.451783
+     Intensity: Min = 1581 Max = 39851 Mean = 7330.306641
+     Photosensor reading: 1133053.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Orange
+         EX filter: 542 Orange
+         EM filter: 597 Orange
+         ND value:  50%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3075.180000)
+ 
+Image 41
+     Time Point: 385.546082
+     Intensity: Min = 1523 Max = 34517 Mean = 7273.337402
+     Photosensor reading: 1133040.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Orange
+         EX filter: 542 Orange
+         EM filter: 597 Orange
+         ND value:  50%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3074.980000)
+ 
+Image 42
+     Time Point: 385.637797
+     Intensity: Min = 1596 Max = 30269 Mean = 7211.747559
+     Photosensor reading: 1133090.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Orange
+         EX filter: 542 Orange
+         EM filter: 597 Orange
+         ND value:  50%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3074.780000)
+ 
+Image 43
+     Time Point: 385.730267
+     Intensity: Min = 1573 Max = 26870 Mean = 7158.319336
+     Photosensor reading: 1133061.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Orange
+         EX filter: 542 Orange
+         EM filter: 597 Orange
+         ND value:  50%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3074.580000)
+ 
+Image 44
+     Time Point: 385.824049
+     Intensity: Min = 1600 Max = 28026 Mean = 7097.037109
+     Photosensor reading: 1133016.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Orange
+         EX filter: 542 Orange
+         EM filter: 597 Orange
+         ND value:  50%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3074.380000)
+ 
+Image 45
+     Time Point: 385.921069
+     Intensity: Min = 1605 Max = 27479 Mean = 7043.323730
+     Photosensor reading: 1133056.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Orange
+         EX filter: 542 Orange
+         EM filter: 597 Orange
+         ND value:  50%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3074.180000)
+ 
+Image 46
+     Time Point: 386.012317
+     Intensity: Min = 1603 Max = 25515 Mean = 6987.021484
+     Photosensor reading: 1132934.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Orange
+         EX filter: 542 Orange
+         EM filter: 597 Orange
+         ND value:  50%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3073.980000)
+ 
+Image 47
+     Time Point: 386.107015
+     Intensity: Min = 1632 Max = 27016 Mean = 6930.344727
+     Photosensor reading: 1133029.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Orange
+         EX filter: 542 Orange
+         EM filter: 597 Orange
+         ND value:  50%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3073.780000)
+ 
+Image 48
+     Time Point: 386.205574
+     Intensity: Min = 1644 Max = 26382 Mean = 6866.278809
+     Photosensor reading: 1132930.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Orange
+         EX filter: 542 Orange
+         EM filter: 597 Orange
+         ND value:  50%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3073.580000)
+ 
+Image 49
+     Time Point: 386.307076
+     Intensity: Min = 1611 Max = 29202 Mean = 6815.055664
+     Photosensor reading: 1133024.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Orange
+         EX filter: 542 Orange
+         EM filter: 597 Orange
+         ND value:  50%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3073.380000)
+ 
+Image 50
+     Time Point: 386.395587
+     Intensity: Min = 1602 Max = 28309 Mean = 6766.243652
+     Photosensor reading: 1132799.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Orange
+         EX filter: 542 Orange
+         EM filter: 597 Orange
+         ND value:  50%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3073.180000)
+ 
+Image 51
+     Time Point: 386.753859
+     Intensity: Min = 1497 Max = 5370 Mean = 2276.604248
+     Photosensor reading: 643016.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Green
+         EX filter: 475 Green
+         EM filter: 525 Green
+         ND value:  70%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3082.980000)
+ 
+Image 52
+     Time Point: 386.903625
+     Intensity: Min = 1408 Max = 5449 Mean = 2177.922119
+     Photosensor reading: 643027.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Green
+         EX filter: 475 Green
+         EM filter: 525 Green
+         ND value:  70%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3082.780000)
+ 
+Image 53
+     Time Point: 387.054553
+     Intensity: Min = 1380 Max = 5962 Mean = 2140.884277
+     Photosensor reading: 642984.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Green
+         EX filter: 475 Green
+         EM filter: 525 Green
+         ND value:  70%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3082.580000)
+ 
+Image 54
+     Time Point: 387.203531
+     Intensity: Min = 1381 Max = 6082 Mean = 2115.409912
+     Photosensor reading: 642947.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Green
+         EX filter: 475 Green
+         EM filter: 525 Green
+         ND value:  70%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3082.380000)
+ 
+Image 55
+     Time Point: 387.348848
+     Intensity: Min = 1329 Max = 6379 Mean = 2092.342285
+     Photosensor reading: 642924.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Green
+         EX filter: 475 Green
+         EM filter: 525 Green
+         ND value:  70%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3082.180000)
+ 
+Image 56
+     Time Point: 387.493552
+     Intensity: Min = 1329 Max = 6450 Mean = 2072.416260
+     Photosensor reading: 642869.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Green
+         EX filter: 475 Green
+         EM filter: 525 Green
+         ND value:  70%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3081.980000)
+ 
+Image 57
+     Time Point: 387.654149
+     Intensity: Min = 1277 Max = 8533 Mean = 2058.120850
+     Photosensor reading: 642902.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Green
+         EX filter: 475 Green
+         EM filter: 525 Green
+         ND value:  70%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3081.780000)
+ 
+Image 58
+     Time Point: 387.799619
+     Intensity: Min = 1317 Max = 10879 Mean = 2039.071777
+     Photosensor reading: 642890.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Green
+         EX filter: 475 Green
+         EM filter: 525 Green
+         ND value:  70%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3081.580000)
+ 
+Image 59
+     Time Point: 387.954344
+     Intensity: Min = 1293 Max = 11038 Mean = 2025.043335
+     Photosensor reading: 642877.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Green
+         EX filter: 475 Green
+         EM filter: 525 Green
+         ND value:  70%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3081.380000)
+ 
+Image 60
+     Time Point: 388.098861
+     Intensity: Min = 1268 Max = 11605 Mean = 2009.892212
+     Photosensor reading: 642855.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Green
+         EX filter: 475 Green
+         EM filter: 525 Green
+         ND value:  70%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3081.180000)
+ 
+Image 61
+     Time Point: 388.237337
+     Intensity: Min = 1261 Max = 10304 Mean = 1995.174438
+     Photosensor reading: 642788.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Green
+         EX filter: 475 Green
+         EM filter: 525 Green
+         ND value:  70%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3080.980000)
+ 
+Image 62
+     Time Point: 388.376593
+     Intensity: Min = 1246 Max = 10522 Mean = 1981.189819
+     Photosensor reading: 642824.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Green
+         EX filter: 475 Green
+         EM filter: 525 Green
+         ND value:  70%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3080.780000)
+ 
+Image 63
+     Time Point: 388.513878
+     Intensity: Min = 1231 Max = 9577 Mean = 1969.457275
+     Photosensor reading: 642788.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Green
+         EX filter: 475 Green
+         EM filter: 525 Green
+         ND value:  70%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3080.580000)
+ 
+Image 64
+     Time Point: 388.649103
+     Intensity: Min = 1228 Max = 9215 Mean = 1956.315308
+     Photosensor reading: 642747.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Green
+         EX filter: 475 Green
+         EM filter: 525 Green
+         ND value:  70%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3080.380000)
+ 
+Image 65
+     Time Point: 388.786907
+     Intensity: Min = 1226 Max = 9979 Mean = 1946.933472
+     Photosensor reading: 642782.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Green
+         EX filter: 475 Green
+         EM filter: 525 Green
+         ND value:  70%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3080.180000)
+ 
+Image 66
+     Time Point: 388.923607
+     Intensity: Min = 1223 Max = 9898 Mean = 1935.003662
+     Photosensor reading: 642746.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Green
+         EX filter: 475 Green
+         EM filter: 525 Green
+         ND value:  70%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3079.980000)
+ 
+Image 67
+     Time Point: 389.061388
+     Intensity: Min = 1217 Max = 10445 Mean = 1924.545166
+     Photosensor reading: 642770.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Green
+         EX filter: 475 Green
+         EM filter: 525 Green
+         ND value:  70%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3079.780000)
+ 
+Image 68
+     Time Point: 389.200119
+     Intensity: Min = 1198 Max = 11239 Mean = 1913.401367
+     Photosensor reading: 642750.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Green
+         EX filter: 475 Green
+         EM filter: 525 Green
+         ND value:  70%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3079.580000)
+ 
+Image 69
+     Time Point: 389.348872
+     Intensity: Min = 1167 Max = 10069 Mean = 1907.253662
+     Photosensor reading: 642808.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Green
+         EX filter: 475 Green
+         EM filter: 525 Green
+         ND value:  70%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3079.380000)
+ 
+Image 70
+     Time Point: 389.516904
+     Intensity: Min = 1186 Max = 10964 Mean = 1900.911987
+     Photosensor reading: 642857.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Green
+         EX filter: 475 Green
+         EM filter: 525 Green
+         ND value:  70%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3079.180000)
+ 
+Image 71
+     Time Point: 389.675974
+     Intensity: Min = 1196 Max = 10193 Mean = 1890.380859
+     Photosensor reading: 642814.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Green
+         EX filter: 475 Green
+         EM filter: 525 Green
+         ND value:  70%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3078.980000)
+ 
+Image 72
+     Time Point: 389.821123
+     Intensity: Min = 1145 Max = 10469 Mean = 1880.475708
+     Photosensor reading: 642773.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Green
+         EX filter: 475 Green
+         EM filter: 525 Green
+         ND value:  70%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3078.780000)
+ 
+Image 73
+     Time Point: 389.972892
+     Intensity: Min = 1146 Max = 10875 Mean = 1872.605103
+     Photosensor reading: 642786.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Green
+         EX filter: 475 Green
+         EM filter: 525 Green
+         ND value:  70%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3078.580000)
+ 
+Image 74
+     Time Point: 390.119141
+     Intensity: Min = 1157 Max = 10623 Mean = 1862.669189
+     Photosensor reading: 642769.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Green
+         EX filter: 475 Green
+         EM filter: 525 Green
+         ND value:  70%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3078.380000)
+ 
+Image 75
+     Time Point: 390.263848
+     Intensity: Min = 1152 Max = 12870 Mean = 1853.620850
+     Photosensor reading: 642754.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Green
+         EX filter: 475 Green
+         EM filter: 525 Green
+         ND value:  70%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3078.180000)
+ 
+Image 76
+     Time Point: 390.403642
+     Intensity: Min = 1074 Max = 12776 Mean = 1843.918823
+     Photosensor reading: 642770.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Green
+         EX filter: 475 Green
+         EM filter: 525 Green
+         ND value:  70%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3077.980000)
+ 
+Image 77
+     Time Point: 390.546928
+     Intensity: Min = 1121 Max = 10495 Mean = 1836.895630
+     Photosensor reading: 642759.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Green
+         EX filter: 475 Green
+         EM filter: 525 Green
+         ND value:  70%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3077.780000)
+ 
+Image 78
+     Time Point: 390.694420
+     Intensity: Min = 1125 Max = 10282 Mean = 1828.729370
+     Photosensor reading: 642743.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Green
+         EX filter: 475 Green
+         EM filter: 525 Green
+         ND value:  70%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3077.580000)
+ 
+Image 79
+     Time Point: 390.838590
+     Intensity: Min = 1130 Max = 10908 Mean = 1821.062134
+     Photosensor reading: 642733.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Green
+         EX filter: 475 Green
+         EM filter: 525 Green
+         ND value:  70%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3077.380000)
+ 
+Image 80
+     Time Point: 390.975452
+     Intensity: Min = 1091 Max = 9646 Mean = 1812.335083
+     Photosensor reading: 642689.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Green
+         EX filter: 475 Green
+         EM filter: 525 Green
+         ND value:  70%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3077.180000)
+ 
+Image 81
+     Time Point: 391.114705
+     Intensity: Min = 1099 Max = 8802 Mean = 1805.304443
+     Photosensor reading: 642749.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Green
+         EX filter: 475 Green
+         EM filter: 525 Green
+         ND value:  70%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3076.980000)
+ 
+Image 82
+     Time Point: 391.253384
+     Intensity: Min = 1107 Max = 9656 Mean = 1798.084106
+     Photosensor reading: 642685.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Green
+         EX filter: 475 Green
+         EM filter: 525 Green
+         ND value:  70%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3076.780000)
+ 
+Image 83
+     Time Point: 391.390669
+     Intensity: Min = 1115 Max = 9221 Mean = 1791.129150
+     Photosensor reading: 642735.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Green
+         EX filter: 475 Green
+         EM filter: 525 Green
+         ND value:  70%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3076.580000)
+ 
+Image 84
+     Time Point: 391.526407
+     Intensity: Min = 1123 Max = 9418 Mean = 1783.435181
+     Photosensor reading: 642699.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Green
+         EX filter: 475 Green
+         EM filter: 525 Green
+         ND value:  70%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3076.380000)
+ 
+Image 85
+     Time Point: 391.664458
+     Intensity: Min = 1066 Max = 9750 Mean = 1777.383423
+     Photosensor reading: 642692.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Green
+         EX filter: 475 Green
+         EM filter: 525 Green
+         ND value:  70%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3076.180000)
+ 
+Image 86
+     Time Point: 392.052384
+     Intensity: Min = 1111 Max = 9821 Mean = 1793.627075
+     Photosensor reading: 643000.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Green
+         EX filter: 475 Green
+         EM filter: 525 Green
+         ND value:  70%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3075.980000)
+ 
+Image 87
+     Time Point: 392.198409
+     Intensity: Min = 1078 Max = 8623 Mean = 1773.014893
+     Photosensor reading: 642854.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Green
+         EX filter: 475 Green
+         EM filter: 525 Green
+         ND value:  70%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3075.780000)
+ 
+Image 88
+     Time Point: 392.341404
+     Intensity: Min = 1085 Max = 8819 Mean = 1763.573486
+     Photosensor reading: 642816.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Green
+         EX filter: 475 Green
+         EM filter: 525 Green
+         ND value:  70%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3075.580000)
+ 
+Image 89
+     Time Point: 392.482407
+     Intensity: Min = 1085 Max = 9314 Mean = 1756.378052
+     Photosensor reading: 642785.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Green
+         EX filter: 475 Green
+         EM filter: 525 Green
+         ND value:  70%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3075.380000)
+ 
+Image 90
+     Time Point: 392.644676
+     Intensity: Min = 1061 Max = 8519 Mean = 1750.945801
+     Photosensor reading: 642779.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Green
+         EX filter: 475 Green
+         EM filter: 525 Green
+         ND value:  70%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3075.180000)
+ 
+Image 91
+     Time Point: 392.785433
+     Intensity: Min = 1087 Max = 8897 Mean = 1742.007568
+     Photosensor reading: 642709.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Green
+         EX filter: 475 Green
+         EM filter: 525 Green
+         ND value:  70%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3074.980000)
+ 
+Image 92
+     Time Point: 392.931462
+     Intensity: Min = 1077 Max = 9280 Mean = 1736.607178
+     Photosensor reading: 642722.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Green
+         EX filter: 475 Green
+         EM filter: 525 Green
+         ND value:  70%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3074.780000)
+ 
+Image 93
+     Time Point: 393.076485
+     Intensity: Min = 1087 Max = 9864 Mean = 1729.429077
+     Photosensor reading: 642700.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Green
+         EX filter: 475 Green
+         EM filter: 525 Green
+         ND value:  70%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3074.580000)
+ 
+Image 94
+     Time Point: 393.218411
+     Intensity: Min = 1055 Max = 8685 Mean = 1722.637573
+     Photosensor reading: 642687.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Green
+         EX filter: 475 Green
+         EM filter: 525 Green
+         ND value:  70%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3074.380000)
+ 
+Image 95
+     Time Point: 393.361637
+     Intensity: Min = 1069 Max = 8235 Mean = 1717.777344
+     Photosensor reading: 642665.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Green
+         EX filter: 475 Green
+         EM filter: 525 Green
+         ND value:  70%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3074.180000)
+ 
+Image 96
+     Time Point: 393.542920
+     Intensity: Min = 1076 Max = 7418 Mean = 1715.806396
+     Photosensor reading: 642764.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Green
+         EX filter: 475 Green
+         EM filter: 525 Green
+         ND value:  70%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3073.980000)
+ 
+Image 97
+     Time Point: 393.685992
+     Intensity: Min = 1078 Max = 7351 Mean = 1706.645020
+     Photosensor reading: 642694.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Green
+         EX filter: 475 Green
+         EM filter: 525 Green
+         ND value:  70%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3073.780000)
+ 
+Image 98
+     Time Point: 393.900721
+     Intensity: Min = 1050 Max = 6996 Mean = 1707.341309
+     Photosensor reading: 642840.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Green
+         EX filter: 475 Green
+         EM filter: 525 Green
+         ND value:  70%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3073.580000)
+ 
+Image 99
+     Time Point: 394.048215
+     Intensity: Min = 1037 Max = 6009 Mean = 1696.643433
+     Photosensor reading: 642749.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Green
+         EX filter: 475 Green
+         EM filter: 525 Green
+         ND value:  70%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3073.380000)
+ 
+Image 100
+     Time Point: 394.192496
+     Intensity: Min = 1078 Max = 5110 Mean = 1689.994019
+     Photosensor reading: 642710.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Green
+         EX filter: 475 Green
+         EM filter: 525 Green
+         ND value:  70%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3073.180000)
+ 
+Image 101
+     Time Point: 394.627962
+     Intensity: Min = 1361 Max = 4820 Mean = 2591.104980
+     Photosensor reading: 1879132.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Far-Red
+         EX filter: 632 Far-Red
+         EM filter: 679 Far-Red
+         ND value:  80%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3082.980000)
+ 
+Image 102
+     Time Point: 394.773762
+     Intensity: Min = 1270 Max = 4551 Mean = 2454.262451
+     Photosensor reading: 1878007.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Far-Red
+         EX filter: 632 Far-Red
+         EM filter: 679 Far-Red
+         ND value:  80%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3082.780000)
+ 
+Image 103
+     Time Point: 394.918769
+     Intensity: Min = 1191 Max = 4187 Mean = 2341.389893
+     Photosensor reading: 1877342.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Far-Red
+         EX filter: 632 Far-Red
+         EM filter: 679 Far-Red
+         ND value:  80%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3082.580000)
+ 
+Image 104
+     Time Point: 395.091577
+     Intensity: Min = 1136 Max = 4070 Mean = 2247.667480
+     Photosensor reading: 1877567.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Far-Red
+         EX filter: 632 Far-Red
+         EM filter: 679 Far-Red
+         ND value:  80%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3082.380000)
+ 
+Image 105
+     Time Point: 395.239843
+     Intensity: Min = 1084 Max = 3923 Mean = 2166.829102
+     Photosensor reading: 1877142.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Far-Red
+         EX filter: 632 Far-Red
+         EM filter: 679 Far-Red
+         ND value:  80%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3082.180000)
+ 
+Image 106
+     Time Point: 395.382780
+     Intensity: Min = 1055 Max = 3729 Mean = 2097.083496
+     Photosensor reading: 1876692.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Far-Red
+         EX filter: 632 Far-Red
+         EM filter: 679 Far-Red
+         ND value:  80%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3081.980000)
+ 
+Image 107
+     Time Point: 395.522544
+     Intensity: Min = 984 Max = 3678 Mean = 2036.141602
+     Photosensor reading: 1876335.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Far-Red
+         EX filter: 632 Far-Red
+         EM filter: 679 Far-Red
+         ND value:  80%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3081.780000)
+ 
+Image 108
+     Time Point: 395.664041
+     Intensity: Min = 922 Max = 3830 Mean = 1981.727173
+     Photosensor reading: 1876316.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Far-Red
+         EX filter: 632 Far-Red
+         EM filter: 679 Far-Red
+         ND value:  80%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3081.580000)
+ 
+Image 109
+     Time Point: 395.859527
+     Intensity: Min = 942 Max = 3787 Mean = 1934.756836
+     Photosensor reading: 1877266.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Far-Red
+         EX filter: 632 Far-Red
+         EM filter: 679 Far-Red
+         ND value:  80%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3081.380000)
+ 
+Image 110
+     Time Point: 396.004505
+     Intensity: Min = 914 Max = 3673 Mean = 1891.306396
+     Photosensor reading: 1876531.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Far-Red
+         EX filter: 632 Far-Red
+         EM filter: 679 Far-Red
+         ND value:  80%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3081.180000)
+ 
+Image 111
+     Time Point: 396.143069
+     Intensity: Min = 877 Max = 3575 Mean = 1850.197998
+     Photosensor reading: 1876028.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Far-Red
+         EX filter: 632 Far-Red
+         EM filter: 679 Far-Red
+         ND value:  80%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3080.980000)
+ 
+Image 112
+     Time Point: 396.280534
+     Intensity: Min = 831 Max = 3502 Mean = 1815.916992
+     Photosensor reading: 1875844.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Far-Red
+         EX filter: 632 Far-Red
+         EM filter: 679 Far-Red
+         ND value:  80%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3080.780000)
+ 
+Image 113
+     Time Point: 396.422286
+     Intensity: Min = 826 Max = 3384 Mean = 1783.084717
+     Photosensor reading: 1875788.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Far-Red
+         EX filter: 632 Far-Red
+         EM filter: 679 Far-Red
+         ND value:  80%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3080.580000)
+ 
+Image 114
+     Time Point: 396.575842
+     Intensity: Min = 783 Max = 3262 Mean = 1750.653076
+     Photosensor reading: 1876150.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Far-Red
+         EX filter: 632 Far-Red
+         EM filter: 679 Far-Red
+         ND value:  80%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3080.380000)
+ 
+Image 115
+     Time Point: 396.719830
+     Intensity: Min = 759 Max = 3430 Mean = 1721.877441
+     Photosensor reading: 1875829.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Far-Red
+         EX filter: 632 Far-Red
+         EM filter: 679 Far-Red
+         ND value:  80%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3080.180000)
+ 
+Image 116
+     Time Point: 396.865829
+     Intensity: Min = 769 Max = 3655 Mean = 1694.807129
+     Photosensor reading: 1875767.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Far-Red
+         EX filter: 632 Far-Red
+         EM filter: 679 Far-Red
+         ND value:  80%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3079.980000)
+ 
+Image 117
+     Time Point: 397.015070
+     Intensity: Min = 699 Max = 3854 Mean = 1670.783325
+     Photosensor reading: 1875844.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Far-Red
+         EX filter: 632 Far-Red
+         EM filter: 679 Far-Red
+         ND value:  80%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3079.780000)
+ 
+Image 118
+     Time Point: 397.159799
+     Intensity: Min = 721 Max = 3708 Mean = 1648.076416
+     Photosensor reading: 1875682.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Far-Red
+         EX filter: 632 Far-Red
+         EM filter: 679 Far-Red
+         ND value:  80%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3079.580000)
+ 
+Image 119
+     Time Point: 397.312042
+     Intensity: Min = 700 Max = 3704 Mean = 1625.707397
+     Photosensor reading: 1875903.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Far-Red
+         EX filter: 632 Far-Red
+         EM filter: 679 Far-Red
+         ND value:  80%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3079.380000)
+ 
+Image 120
+     Time Point: 397.471787
+     Intensity: Min = 684 Max = 4028 Mean = 1605.653320
+     Photosensor reading: 1875966.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Far-Red
+         EX filter: 632 Far-Red
+         EM filter: 679 Far-Red
+         ND value:  80%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3079.180000)
+ 
+Image 121
+     Time Point: 397.614778
+     Intensity: Min = 661 Max = 4762 Mean = 1586.131104
+     Photosensor reading: 1875619.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Far-Red
+         EX filter: 632 Far-Red
+         EM filter: 679 Far-Red
+         ND value:  80%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3078.980000)
+ 
+Image 122
+     Time Point: 397.751776
+     Intensity: Min = 644 Max = 5622 Mean = 1567.646606
+     Photosensor reading: 1875196.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Far-Red
+         EX filter: 632 Far-Red
+         EM filter: 679 Far-Red
+         ND value:  80%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3078.780000)
+ 
+Image 123
+     Time Point: 397.888798
+     Intensity: Min = 635 Max = 6368 Mean = 1549.673828
+     Photosensor reading: 1875053.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Far-Red
+         EX filter: 632 Far-Red
+         EM filter: 679 Far-Red
+         ND value:  80%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3078.580000)
+ 
+Image 124
+     Time Point: 398.047317
+     Intensity: Min = 623 Max = 6884 Mean = 1533.181641
+     Photosensor reading: 1875646.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Far-Red
+         EX filter: 632 Far-Red
+         EM filter: 679 Far-Red
+         ND value:  80%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3078.380000)
+ 
+Image 125
+     Time Point: 398.189091
+     Intensity: Min = 580 Max = 6771 Mean = 1516.366089
+     Photosensor reading: 1875283.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Far-Red
+         EX filter: 632 Far-Red
+         EM filter: 679 Far-Red
+         ND value:  80%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3078.180000)
+ 
+Image 126
+     Time Point: 398.329583
+     Intensity: Min = 609 Max = 6350 Mean = 1500.682129
+     Photosensor reading: 1875109.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Far-Red
+         EX filter: 632 Far-Red
+         EM filter: 679 Far-Red
+         ND value:  80%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3077.980000)
+ 
+Image 127
+     Time Point: 398.468521
+     Intensity: Min = 604 Max = 5705 Mean = 1486.202148
+     Photosensor reading: 1874935.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Far-Red
+         EX filter: 632 Far-Red
+         EM filter: 679 Far-Red
+         ND value:  80%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3077.780000)
+ 
+Image 128
+     Time Point: 398.605070
+     Intensity: Min = 595 Max = 4887 Mean = 1472.353027
+     Photosensor reading: 1874721.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Far-Red
+         EX filter: 632 Far-Red
+         EM filter: 679 Far-Red
+         ND value:  80%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3077.580000)
+ 
+Image 129
+     Time Point: 398.746607
+     Intensity: Min = 601 Max = 3938 Mean = 1459.099609
+     Photosensor reading: 1874942.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Far-Red
+         EX filter: 632 Far-Red
+         EM filter: 679 Far-Red
+         ND value:  80%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3077.380000)
+ 
+Image 130
+     Time Point: 398.888110
+     Intensity: Min = 567 Max = 3539 Mean = 1446.337524
+     Photosensor reading: 1874926.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Far-Red
+         EX filter: 632 Far-Red
+         EM filter: 679 Far-Red
+         ND value:  80%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3077.180000)
+ 
+Image 131
+     Time Point: 399.102160
+     Intensity: Min = 556 Max = 3082 Mean = 1434.808472
+     Photosensor reading: 1876195.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Far-Red
+         EX filter: 632 Far-Red
+         EM filter: 679 Far-Red
+         ND value:  80%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3076.980000)
+ 
+Image 132
+     Time Point: 399.246584
+     Intensity: Min = 584 Max = 2828 Mean = 1422.483887
+     Photosensor reading: 1875324.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Far-Red
+         EX filter: 632 Far-Red
+         EM filter: 679 Far-Red
+         ND value:  80%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3076.780000)
+ 
+Image 133
+     Time Point: 399.423149
+     Intensity: Min = 490 Max = 2773 Mean = 1412.666260
+     Photosensor reading: 1875766.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Far-Red
+         EX filter: 632 Far-Red
+         EM filter: 679 Far-Red
+         ND value:  80%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3076.580000)
+ 
+Image 134
+     Time Point: 399.562320
+     Intensity: Min = 574 Max = 2889 Mean = 1401.288330
+     Photosensor reading: 1875010.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Far-Red
+         EX filter: 632 Far-Red
+         EM filter: 679 Far-Red
+         ND value:  80%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3076.380000)
+ 
+Image 135
+     Time Point: 399.735356
+     Intensity: Min = 554 Max = 3223 Mean = 1391.079956
+     Photosensor reading: 1875551.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Far-Red
+         EX filter: 632 Far-Red
+         EM filter: 679 Far-Red
+         ND value:  80%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3076.180000)
+ 
+Image 136
+     Time Point: 399.917132
+     Intensity: Min = 558 Max = 3917 Mean = 1382.114624
+     Photosensor reading: 1875772.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Far-Red
+         EX filter: 632 Far-Red
+         EM filter: 679 Far-Red
+         ND value:  80%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3075.980000)
+ 
+Image 137
+     Time Point: 400.086939
+     Intensity: Min = 554 Max = 5423 Mean = 1371.947632
+     Photosensor reading: 1875727.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Far-Red
+         EX filter: 632 Far-Red
+         EM filter: 679 Far-Red
+         ND value:  80%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3075.780000)
+ 
+Image 138
+     Time Point: 400.256551
+     Intensity: Min = 512 Max = 6852 Mean = 1362.106812
+     Photosensor reading: 1875712.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Far-Red
+         EX filter: 632 Far-Red
+         EM filter: 679 Far-Red
+         ND value:  80%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3075.580000)
+ 
+Image 139
+     Time Point: 400.408920
+     Intensity: Min = 519 Max = 7437 Mean = 1353.027588
+     Photosensor reading: 1875281.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Far-Red
+         EX filter: 632 Far-Red
+         EM filter: 679 Far-Red
+         ND value:  80%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3075.380000)
+ 
+Image 140
+     Time Point: 400.547612
+     Intensity: Min = 540 Max = 6958 Mean = 1343.532104
+     Photosensor reading: 1874686.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Far-Red
+         EX filter: 632 Far-Red
+         EM filter: 679 Far-Red
+         ND value:  80%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3075.180000)
+ 
+Image 141
+     Time Point: 400.693133
+     Intensity: Min = 537 Max = 6043 Mean = 1334.834229
+     Photosensor reading: 1874821.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Far-Red
+         EX filter: 632 Far-Red
+         EM filter: 679 Far-Red
+         ND value:  80%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3074.980000)
+ 
+Image 142
+     Time Point: 400.836360
+     Intensity: Min = 529 Max = 5105 Mean = 1326.192383
+     Photosensor reading: 1874651.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Far-Red
+         EX filter: 632 Far-Red
+         EM filter: 679 Far-Red
+         ND value:  80%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3074.780000)
+ 
+Image 143
+     Time Point: 400.987888
+     Intensity: Min = 507 Max = 3815 Mean = 1318.286011
+     Photosensor reading: 1874831.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Far-Red
+         EX filter: 632 Far-Red
+         EM filter: 679 Far-Red
+         ND value:  80%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3074.580000)
+ 
+Image 144
+     Time Point: 401.129905
+     Intensity: Min = 497 Max = 3375 Mean = 1309.317505
+     Photosensor reading: 1874415.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Far-Red
+         EX filter: 632 Far-Red
+         EM filter: 679 Far-Red
+         ND value:  80%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3074.380000)
+ 
+Image 145
+     Time Point: 401.267861
+     Intensity: Min = 533 Max = 3041 Mean = 1301.576660
+     Photosensor reading: 1874242.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Far-Red
+         EX filter: 632 Far-Red
+         EM filter: 679 Far-Red
+         ND value:  80%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3074.180000)
+ 
+Image 146
+     Time Point: 401.408089
+     Intensity: Min = 511 Max = 2861 Mean = 1293.916626
+     Photosensor reading: 1874165.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Far-Red
+         EX filter: 632 Far-Red
+         EM filter: 679 Far-Red
+         ND value:  80%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3073.980000)
+ 
+Image 147
+     Time Point: 401.551364
+     Intensity: Min = 522 Max = 2698 Mean = 1285.883545
+     Photosensor reading: 1874294.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Far-Red
+         EX filter: 632 Far-Red
+         EM filter: 679 Far-Red
+         ND value:  80%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3073.780000)
+ 
+Image 148
+     Time Point: 401.708378
+     Intensity: Min = 518 Max = 2503 Mean = 1278.788818
+     Photosensor reading: 1874523.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Far-Red
+         EX filter: 632 Far-Red
+         EM filter: 679 Far-Red
+         ND value:  80%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3073.580000)
+ 
+Image 149
+     Time Point: 401.957365
+     Intensity: Min = 525 Max = 2591 Mean = 1272.671753
+     Photosensor reading: 1875927.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Far-Red
+         EX filter: 632 Far-Red
+         EM filter: 679 Far-Red
+         ND value:  80%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3073.380000)
+ 
+Image 150
+     Time Point: 402.114693
+     Intensity: Min = 528 Max = 2513 Mean = 1265.003540
+     Photosensor reading: 1875150.000000
+     Exposure time: 0.100000
+     Flat Field Correction: No
+     Channel: Far-Red
+         EX filter: 632 Far-Red
+         EM filter: 679 Far-Red
+         ND value:  80%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3073.180000)
+ 
+Image 151
+     Time Point: 402.551500
+     Intensity: Min = 393 Max = 4601 Mean = 970.174927
+     Photosensor reading: 25123.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Blue
+         EX filter: 390 Blue
+         EM filter: 435 Blue
+         ND value:  10%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3082.980000)
+ 
+Image 152
+     Time Point: 402.643217
+     Intensity: Min = 376 Max = 4850 Mean = 965.585327
+     Photosensor reading: 25140.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Blue
+         EX filter: 390 Blue
+         EM filter: 435 Blue
+         ND value:  10%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3082.780000)
+ 
+Image 153
+     Time Point: 402.736139
+     Intensity: Min = 373 Max = 5120 Mean = 961.697571
+     Photosensor reading: 25143.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Blue
+         EX filter: 390 Blue
+         EM filter: 435 Blue
+         ND value:  10%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3082.580000)
+ 
+Image 154
+     Time Point: 402.835712
+     Intensity: Min = 379 Max = 5518 Mean = 958.819885
+     Photosensor reading: 25139.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Blue
+         EX filter: 390 Blue
+         EM filter: 435 Blue
+         ND value:  10%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3082.380000)
+ 
+Image 155
+     Time Point: 402.957970
+     Intensity: Min = 342 Max = 5887 Mean = 957.136169
+     Photosensor reading: 25154.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Blue
+         EX filter: 390 Blue
+         EM filter: 435 Blue
+         ND value:  10%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3082.180000)
+ 
+Image 156
+     Time Point: 403.051418
+     Intensity: Min = 359 Max = 6179 Mean = 954.058899
+     Photosensor reading: 25146.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Blue
+         EX filter: 390 Blue
+         EM filter: 435 Blue
+         ND value:  10%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3081.980000)
+ 
+Image 157
+     Time Point: 403.151141
+     Intensity: Min = 349 Max = 6379 Mean = 951.687683
+     Photosensor reading: 25135.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Blue
+         EX filter: 390 Blue
+         EM filter: 435 Blue
+         ND value:  10%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3081.780000)
+ 
+Image 158
+     Time Point: 403.244400
+     Intensity: Min = 348 Max = 6751 Mean = 949.196289
+     Photosensor reading: 25139.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Blue
+         EX filter: 390 Blue
+         EM filter: 435 Blue
+         ND value:  10%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3081.580000)
+ 
+Image 159
+     Time Point: 403.347934
+     Intensity: Min = 326 Max = 6709 Mean = 947.206116
+     Photosensor reading: 25144.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Blue
+         EX filter: 390 Blue
+         EM filter: 435 Blue
+         ND value:  10%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3081.380000)
+ 
+Image 160
+     Time Point: 403.442673
+     Intensity: Min = 324 Max = 6698 Mean = 944.758484
+     Photosensor reading: 25135.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Blue
+         EX filter: 390 Blue
+         EM filter: 435 Blue
+         ND value:  10%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3081.180000)
+ 
+Image 161
+     Time Point: 403.532413
+     Intensity: Min = 314 Max = 6748 Mean = 942.952148
+     Photosensor reading: 25139.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Blue
+         EX filter: 390 Blue
+         EM filter: 435 Blue
+         ND value:  10%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3080.980000)
+ 
+Image 162
+     Time Point: 403.625448
+     Intensity: Min = 320 Max = 6740 Mean = 940.439758
+     Photosensor reading: 25132.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Blue
+         EX filter: 390 Blue
+         EM filter: 435 Blue
+         ND value:  10%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3080.780000)
+ 
+Image 163
+     Time Point: 403.720405
+     Intensity: Min = 303 Max = 6930 Mean = 937.378845
+     Photosensor reading: 25131.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Blue
+         EX filter: 390 Blue
+         EM filter: 435 Blue
+         ND value:  10%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3080.580000)
+ 
+Image 164
+     Time Point: 403.831708
+     Intensity: Min = 281 Max = 6882 Mean = 936.101074
+     Photosensor reading: 25145.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Blue
+         EX filter: 390 Blue
+         EM filter: 435 Blue
+         ND value:  10%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3080.380000)
+ 
+Image 165
+     Time Point: 403.927217
+     Intensity: Min = 287 Max = 6853 Mean = 933.680725
+     Photosensor reading: 25136.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Blue
+         EX filter: 390 Blue
+         EM filter: 435 Blue
+         ND value:  10%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3080.180000)
+ 
+Image 166
+     Time Point: 404.058492
+     Intensity: Min = 264 Max = 7192 Mean = 930.880127
+     Photosensor reading: 25143.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Blue
+         EX filter: 390 Blue
+         EM filter: 435 Blue
+         ND value:  10%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3079.980000)
+ 
+Image 167
+     Time Point: 404.145443
+     Intensity: Min = 269 Max = 7077 Mean = 929.007874
+     Photosensor reading: 25142.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Blue
+         EX filter: 390 Blue
+         EM filter: 435 Blue
+         ND value:  10%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3079.780000)
+ 
+Image 168
+     Time Point: 404.252387
+     Intensity: Min = 257 Max = 7173 Mean = 926.173584
+     Photosensor reading: 25135.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Blue
+         EX filter: 390 Blue
+         EM filter: 435 Blue
+         ND value:  10%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3079.580000)
+ 
+Image 169
+     Time Point: 404.347650
+     Intensity: Min = 254 Max = 7273 Mean = 923.818115
+     Photosensor reading: 25137.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Blue
+         EX filter: 390 Blue
+         EM filter: 435 Blue
+         ND value:  10%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3079.380000)
+ 
+Image 170
+     Time Point: 404.440415
+     Intensity: Min = 242 Max = 7185 Mean = 920.574951
+     Photosensor reading: 25130.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Blue
+         EX filter: 390 Blue
+         EM filter: 435 Blue
+         ND value:  10%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3079.180000)
+ 
+Image 171
+     Time Point: 404.543464
+     Intensity: Min = 230 Max = 7190 Mean = 918.288330
+     Photosensor reading: 25135.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Blue
+         EX filter: 390 Blue
+         EM filter: 435 Blue
+         ND value:  10%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3078.980000)
+ 
+Image 172
+     Time Point: 404.629248
+     Intensity: Min = 233 Max = 7210 Mean = 916.048462
+     Photosensor reading: 25139.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Blue
+         EX filter: 390 Blue
+         EM filter: 435 Blue
+         ND value:  10%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3078.780000)
+ 
+Image 173
+     Time Point: 404.724687
+     Intensity: Min = 227 Max = 6971 Mean = 913.472290
+     Photosensor reading: 25138.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Blue
+         EX filter: 390 Blue
+         EM filter: 435 Blue
+         ND value:  10%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3078.580000)
+ 
+Image 174
+     Time Point: 404.819447
+     Intensity: Min = 224 Max = 7177 Mean = 910.741333
+     Photosensor reading: 25131.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Blue
+         EX filter: 390 Blue
+         EM filter: 435 Blue
+         ND value:  10%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3078.380000)
+ 
+Image 175
+     Time Point: 404.945990
+     Intensity: Min = 217 Max = 7351 Mean = 907.314026
+     Photosensor reading: 25137.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Blue
+         EX filter: 390 Blue
+         EM filter: 435 Blue
+         ND value:  10%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3078.180000)
+ 
+Image 176
+     Time Point: 405.032948
+     Intensity: Min = 225 Max = 7318 Mean = 905.631836
+     Photosensor reading: 25142.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Blue
+         EX filter: 390 Blue
+         EM filter: 435 Blue
+         ND value:  10%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3077.980000)
+ 
+Image 177
+     Time Point: 405.131418
+     Intensity: Min = 228 Max = 7419 Mean = 901.918762
+     Photosensor reading: 25140.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Blue
+         EX filter: 390 Blue
+         EM filter: 435 Blue
+         ND value:  10%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3077.780000)
+ 
+Image 178
+     Time Point: 405.227945
+     Intensity: Min = 217 Max = 7142 Mean = 898.458008
+     Photosensor reading: 25145.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Blue
+         EX filter: 390 Blue
+         EM filter: 435 Blue
+         ND value:  10%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3077.580000)
+ 
+Image 179
+     Time Point: 405.314448
+     Intensity: Min = 214 Max = 7156 Mean = 896.989624
+     Photosensor reading: 25139.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Blue
+         EX filter: 390 Blue
+         EM filter: 435 Blue
+         ND value:  10%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3077.380000)
+ 
+Image 180
+     Time Point: 405.410259
+     Intensity: Min = 214 Max = 7395 Mean = 893.816589
+     Photosensor reading: 25129.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Blue
+         EX filter: 390 Blue
+         EM filter: 435 Blue
+         ND value:  10%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3077.180000)
+ 
+Image 181
+     Time Point: 405.503941
+     Intensity: Min = 216 Max = 7832 Mean = 890.703918
+     Photosensor reading: 25133.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Blue
+         EX filter: 390 Blue
+         EM filter: 435 Blue
+         ND value:  10%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3076.980000)
+ 
+Image 182
+     Time Point: 405.597474
+     Intensity: Min = 201 Max = 7896 Mean = 888.450684
+     Photosensor reading: 25136.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Blue
+         EX filter: 390 Blue
+         EM filter: 435 Blue
+         ND value:  10%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3076.780000)
+ 
+Image 183
+     Time Point: 405.684678
+     Intensity: Min = 204 Max = 7981 Mean = 886.410217
+     Photosensor reading: 25133.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Blue
+         EX filter: 390 Blue
+         EM filter: 435 Blue
+         ND value:  10%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3076.580000)
+ 
+Image 184
+     Time Point: 405.807772
+     Intensity: Min = 191 Max = 7909 Mean = 883.033875
+     Photosensor reading: 25136.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Blue
+         EX filter: 390 Blue
+         EM filter: 435 Blue
+         ND value:  10%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3076.380000)
+ 
+Image 185
+     Time Point: 405.902953
+     Intensity: Min = 202 Max = 7746 Mean = 881.337646
+     Photosensor reading: 25136.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Blue
+         EX filter: 390 Blue
+         EM filter: 435 Blue
+         ND value:  10%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3076.180000)
+ 
+Image 186
+     Time Point: 405.997502
+     Intensity: Min = 175 Max = 7825 Mean = 879.712646
+     Photosensor reading: 25132.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Blue
+         EX filter: 390 Blue
+         EM filter: 435 Blue
+         ND value:  10%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3075.980000)
+ 
+Image 187
+     Time Point: 406.088495
+     Intensity: Min = 183 Max = 7448 Mean = 877.093506
+     Photosensor reading: 25133.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Blue
+         EX filter: 390 Blue
+         EM filter: 435 Blue
+         ND value:  10%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3075.780000)
+ 
+Image 188
+     Time Point: 406.188987
+     Intensity: Min = 187 Max = 7386 Mean = 873.546875
+     Photosensor reading: 25131.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Blue
+         EX filter: 390 Blue
+         EM filter: 435 Blue
+         ND value:  10%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3075.580000)
+ 
+Image 189
+     Time Point: 406.276283
+     Intensity: Min = 183 Max = 7258 Mean = 872.003662
+     Photosensor reading: 25126.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Blue
+         EX filter: 390 Blue
+         EM filter: 435 Blue
+         ND value:  10%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3075.380000)
+ 
+Image 190
+     Time Point: 406.367957
+     Intensity: Min = 179 Max = 7144 Mean = 870.607788
+     Photosensor reading: 25136.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Blue
+         EX filter: 390 Blue
+         EM filter: 435 Blue
+         ND value:  10%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3075.180000)
+ 
+Image 191
+     Time Point: 406.460784
+     Intensity: Min = 170 Max = 7062 Mean = 867.814331
+     Photosensor reading: 25137.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Blue
+         EX filter: 390 Blue
+         EM filter: 435 Blue
+         ND value:  10%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3074.980000)
+ 
+Image 192
+     Time Point: 406.548271
+     Intensity: Min = 166 Max = 7042 Mean = 865.454468
+     Photosensor reading: 25132.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Blue
+         EX filter: 390 Blue
+         EM filter: 435 Blue
+         ND value:  10%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3074.780000)
+ 
+Image 193
+     Time Point: 406.643485
+     Intensity: Min = 179 Max = 7108 Mean = 863.212769
+     Photosensor reading: 25131.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Blue
+         EX filter: 390 Blue
+         EM filter: 435 Blue
+         ND value:  10%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3074.580000)
+ 
+Image 194
+     Time Point: 406.742748
+     Intensity: Min = 175 Max = 6857 Mean = 860.811707
+     Photosensor reading: 25137.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Blue
+         EX filter: 390 Blue
+         EM filter: 435 Blue
+         ND value:  10%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3074.380000)
+ 
+Image 195
+     Time Point: 406.835247
+     Intensity: Min = 176 Max = 6679 Mean = 858.703003
+     Photosensor reading: 25131.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Blue
+         EX filter: 390 Blue
+         EM filter: 435 Blue
+         ND value:  10%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3074.180000)
+ 
+Image 196
+     Time Point: 406.964995
+     Intensity: Min = 167 Max = 6272 Mean = 855.817688
+     Photosensor reading: 25135.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Blue
+         EX filter: 390 Blue
+         EM filter: 435 Blue
+         ND value:  10%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3073.980000)
+ 
+Image 197
+     Time Point: 407.058763
+     Intensity: Min = 165 Max = 6442 Mean = 854.100220
+     Photosensor reading: 25135.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Blue
+         EX filter: 390 Blue
+         EM filter: 435 Blue
+         ND value:  10%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3073.780000)
+ 
+Image 198
+     Time Point: 407.150548
+     Intensity: Min = 169 Max = 6265 Mean = 852.457642
+     Photosensor reading: 25137.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Blue
+         EX filter: 390 Blue
+         EM filter: 435 Blue
+         ND value:  10%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3073.580000)
+ 
+Image 199
+     Time Point: 407.246487
+     Intensity: Min = 168 Max = 6072 Mean = 849.906982
+     Photosensor reading: 25136.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Blue
+         EX filter: 390 Blue
+         EM filter: 435 Blue
+         ND value:  10%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3073.380000)
+ 
+Image 200
+     Time Point: 407.344971
+     Intensity: Min = 157 Max = 5792 Mean = 847.403259
+     Photosensor reading: 25138.000000
+     Exposure time: 0.050000
+     Flat Field Correction: No
+     Channel: Blue
+         EX filter: 390 Blue
+         EM filter: 435 Blue
+         ND value:  10%
+     Polychroic: B-G-O-FR
+     Stage Coordinates: (69861.550293,41531.010742,3073.180000)
+ 
